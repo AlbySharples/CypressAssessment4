@@ -3,8 +3,8 @@
 Automated tests for a web application, written in JavaScript with Cypress.
 
 ## What it tests
-- [Website or app being tested]
-- [Main features tested, e.g. login, forms, navigation]
+- Multiple websites such as TradeMe and Calculator
+- Do multiple calculations and select sertain settings for a filtered search
 
 ## How to run
 You'll need Node.js installed.
